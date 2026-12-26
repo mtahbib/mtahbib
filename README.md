@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./cyber-header.svg" width="100%" alt="Cybersecurity Banner" />
+<img src="./neural-pulse-lattice.svg" width="100%" alt="Tahbib Manzoor — neural pulse lattice" />
 
 <br/>
 
